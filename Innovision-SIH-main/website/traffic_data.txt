@@ -1,6 +1,16 @@
 {
-"L1": False,
-"L2": False,
-"L3": True,
-"L4": False
+  "timestamp": "2017-05-12 14:00:00",
+  "predictions": {
+    "L1": 89.7,
+    "L2": 29.4,
+    "L3": 16.1,
+    "L4": 9.7
+  },
+  "signals": {
+    "L1": true,
+    "L2": false,
+    "L3": false,
+    "L4": false
+  },
+  "green_lane": "L1"
 }
